@@ -1,0 +1,11 @@
+data/
+work/
+__pycache__/
+*.pyc
+*.nii.gz
+*.npz
+*.npy
+*.pt
+*.parquet
+*.tsv
+!configs/*.tsv
